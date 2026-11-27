@@ -12,18 +12,18 @@ cd v.x.x
 
 python news.py [options]
 
-Options:
--c [jp,us,ru,cn]
+### Options:
+1. -c [jp,us,ru,cn]
        Specify the country for the news feed.
        For example, the items listed above can be used as arguments to disseminate information about Japan, the United States, Russia, and China.
 
--n [x ~ y]
+2. -n [x ~ y]
        The “x to y” specifies the number of lines to display.
 For example, the command [python news.py -c jp -n 10] displays 10 lines of Japanese news. The number is the initial value; after that, the program outputs one or two lines at a time to the terminal.
 
-It includes a feature that saves automatically retrieved news articles, so you can search them later using grep. The files are stored in the directory under [.local/share/news/archive].
+3. It includes a feature that saves automatically retrieved news articles, so you can search them later using grep. The files are stored in the directory under [.local/share/news/archive].
 
-If you want to recursively search a folder for “virus” using grep, for example, enter the following command in the terminal: [grep -riE ‘ウイルス|virus’ “$HOME/.local/share/news/archive”]].
+4. If you want to recursively search a folder for “virus” using grep, for example, enter the following command in the terminal: [grep -riE ‘ウイルス|virus’ “$HOME/.local/share/news/archive”]].
 
 ## Features
 - CUI base.
