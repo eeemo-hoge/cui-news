@@ -21,9 +21,11 @@ python news.py [options]
        The “x to y” specifies the number of lines to display.
 For example, the command [python news.py -c jp -n 10] displays 10 lines of Japanese news. The number is the initial value; after that, the program outputs one or two lines at a time to the terminal.
 
-3. It includes a feature that saves automatically retrieved news articles, so you can search them later using grep. The files are stored in the directory under [.local/share/news/archive].
+### Other functions explanations.
 
-4. If you want to recursively search a folder for “virus” using grep, for example, enter the following command in the terminal: [grep -riE ‘ウイルス|virus’ “$HOME/.local/share/news/archive”]].
+1. It includes a feature that saves automatically retrieved news articles, so you can search them later using grep. The files are stored in the directory under [.local/share/news/archive].
+
+2. If you want to recursively search a folder for “virus” using grep, for example, enter the following command in the terminal: [grep -riE ‘ウイルス|virus’ “$HOME/.local/share/news/archive”]].
 
 ## Features
 - CUI base.
