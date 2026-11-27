@@ -34,6 +34,12 @@ If you want to recursively search a folder for “virus” using grep, for examp
 
 Personally, at this stage, I find the text a bit too stiff, which makes it tiring to read, so I plan to add a feature that allows for a slightly softer rendering.
 
-## Images 
+## Images
+
+### wall preview
+![wall preview](Images/wall-preview.jpg)
+
+### phone preview
+![phone preview](Images/phone-preview.png)
 
 ## License is MIT.
